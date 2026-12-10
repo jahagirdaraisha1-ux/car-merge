@@ -1,0 +1,541 @@
+/* GLOBAL CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #c69b58;
+    --gold-light: #d5ad70;
+    --bg: #080a09;
+    --panel: #111615;
+    --line: #2b302e;
+    --muted: #8b9691;
+    --white: #f2f0eb;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* NAVBAR */
+
+.navbar {
+    background: #080a09;
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold-light);
+    text-decoration: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.logo-box {
+    border: 1px solid var(--gold);
+    padding: 4px 9px;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.nav-text {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* HERO SECTION */
+
+.hero-section {
+    padding: 75px 0;
+    text-align: center;
+    background:
+        linear-gradient(rgba(8,10,9,.92), rgba(8,10,9,.98)),
+        url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1600");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-label {
+    color: var(--gold);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero-section h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+h1 span,
+h2 span {
+    color: var(--gold);
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+
+/* BUTTONS */
+
+.gold-btn {
+    background: var(--gold-light);
+    color: #080a09;
+    border: 1px solid var(--gold-light);
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    background: transparent;
+    color: var(--gold-light);
+}
+
+.cancel-btn {
+    background: transparent;
+    color: var(--white);
+    border: 1px solid var(--line);
+    padding: 12px 18px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.cancel-btn:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+}
+
+
+/* SECTION COMMON */
+
+.form-section,
+.collection-section {
+    padding: 65px 0;
+}
+
+.form-section {
+    background: #0d1110;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 28px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+}
+
+.heading-description {
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 1.8;
+    max-width: 230px;
+}
+
+
+/* FORM CARD */
+
+.form-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    padding: 25px;
+}
+
+.form-title {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.form-icon {
+    width: 38px;
+    height: 38px;
+    border: 1px solid #75603d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--gold);
+}
+
+.form-title h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    margin: 0;
+}
+
+.form-title p {
+    color: var(--muted);
+    font-size: 10px;
+    margin: 4px 0 0;
+}
+
+.inventory-label {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-left: auto;
+}
+
+.form-card label {
+    color: #c9c9c2;
+    font-size: 10px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.form-card input,
+.form-card select,
+.filter-card input,
+.filter-card select {
+    width: 100%;
+    background: #090d0c;
+    border: 1px solid var(--line);
+    color: var(--white);
+    outline: none;
+    padding: 11px;
+    font-size: 11px;
+    border-radius: 0;
+}
+
+.form-card input:focus,
+.form-card select:focus,
+.filter-card input:focus,
+.filter-card select:focus {
+    border-color: var(--gold);
+}
+
+.form-card input::placeholder,
+.filter-card input::placeholder {
+    color: #68736d;
+}
+
+.form-card select option,
+.filter-card select option {
+    background: #111615;
+    color: white;
+}
+
+.form-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 17px;
+    gap: 15px;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: 9px;
+    margin: 0;
+}
+
+
+/* FILTER SECTION */
+
+.filter-card {
+    display: grid;
+    grid-template-columns: 1.5fr .9fr auto;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    margin-bottom: 18px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box i {
+    position: absolute;
+    top: 14px;
+    left: 12px;
+    color: var(--gold);
+    font-size: 11px;
+}
+
+.search-box input {
+    padding-left: 35px;
+}
+
+#carCount {
+    color: var(--muted);
+    font-size: 10px;
+    margin: 0;
+    text-align: right;
+    white-space: nowrap;
+}
+
+
+/* CAR CARD */
+
+.car-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    height: 100%;
+    transition: .3s;
+}
+
+.car-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-5px);
+}
+
+.car-image-box {
+    height: 190px;
+    position: relative;
+    overflow: hidden;
+    background: #080a09;
+}
+
+.car-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.car-card:hover .car-image {
+    transform: scale(1.05);
+}
+
+.edition-label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: #080a09;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    font-size: 9px;
+    padding: 6px 10px;
+    letter-spacing: 1px;
+}
+
+.car-details {
+    padding: 16px;
+}
+
+.car-brand {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+}
+
+.car-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 9px;
+}
+
+.car-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 9px;
+    padding-bottom: 13px;
+    border-bottom: 1px solid var(--line);
+}
+
+.car-meta i {
+    color: var(--gold);
+    margin-right: 4px;
+}
+
+.car-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+}
+
+.car-price {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 6px;
+}
+
+.action-btn {
+    background: transparent;
+    border: 1px solid #454c48;
+    color: var(--white);
+    width: 29px;
+    height: 29px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.edit-btn:hover {
+    background: var(--gold);
+    color: #080a09;
+}
+
+.delete-btn:hover {
+    background: #9b3939;
+    border-color: #9b3939;
+}
+
+
+/* EMPTY MESSAGE */
+
+.empty-message {
+    text-align: center;
+    color: var(--muted);
+    padding: 50px 15px;
+    border: 1px dashed var(--line);
+}
+
+.empty-message i {
+    font-size: 30px;
+    color: var(--gold);
+    margin-bottom: 15px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: #080a09;
+    border-top: 1px solid var(--line);
+    padding: 25px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-content p {
+    color: var(--muted);
+    font-size: 9px;
+    margin: 0;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    color: var(--gold);
+    cursor: pointer;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+
+    .hero-section h1 {
+        font-size: 34px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .filter-card {
+        grid-template-columns: 1fr;
+    }
+
+    #carCount {
+        text-align: left;
+    }
+
+    .form-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .inventory-label {
+        font-size: 8px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .nav-text {
+        display: none;
+    }
+
+    .form-card {
+        padding: 15px;
+    }
+
+    .form-title {
+        flex-wrap: wrap;
+    }
+
+    .inventory-label {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .car-image-box {
+        height: 180px;
+    }
+
+}
