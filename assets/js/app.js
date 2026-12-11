@@ -247,4 +247,4 @@ function onCarUpdate() {
     
 
 }
-
+updateCarBtn.addEventListener('click',onCarUpdate)
