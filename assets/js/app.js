@@ -250,7 +250,7 @@ function onRemove(ele) {
     document.querySelector('.form-section').scrollIntoView({
         behavior: 'smooth'
     });
-}
+
 // add function
 function onAdd(ele){
     ele.preventDefault()
