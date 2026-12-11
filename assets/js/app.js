@@ -185,6 +185,40 @@ function onEdit(ele) {
     if(!editObj){
         return;
     } 
+// REMOVE FUNCTIONALITY
+
+function onRemove(ele) {
+
+    let removeId = +ele.getAttribute('data-id');
+
+    Swal.fire({
+        title: 'Are you sure?',
+        text: 'This vehicle will be removed from your collection.',
+        icon: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#c9a24d',
+        cancelButtonColor: '#444',
+        confirmButtonText: 'Yes, remove it'
+    }).then(result => {
+
+        if (result.isConfirmed) {
+
+            carArr = carArr.filter(car => car.carId !== removeId);
+
+            saveData();
+
+            createCar(carArr);
+
+            Swal.fire({
+                title: 'Removed!',
+                text: 'Vehicle has been removed.',
+                icon: 'success',
+                timer: 1500,
+                showConfirmButton: false
+            });
+        }
+    });
+}
 
     carNameControl.value = editObj.carName;
     carBrandControl.value = editObj.carBrand;
