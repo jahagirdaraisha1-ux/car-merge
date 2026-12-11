@@ -236,21 +236,6 @@ function onRemove(ele) {
     });
 }
 
-    carNameControl.value = editObj.carName;
-    carBrandControl.value = editObj.carBrand;
-    carPriceControl.value = editObj.carPrice;
-    carYearControl.value = editObj.carYear;
-    carFuelControl.value = editObj.carFuel;
-    carTransmissionControl.value = editObj.carTransmission;
-    carImageControl.value = editObj.carImage;
-
-    addCarBtn.classList.add('d-none');
-    updateCarBtn.classList.remove('d-none');
-
-    document.querySelector('.form-section').scrollIntoView({
-        behavior: 'smooth'
-    });
-}
 
 //update functionality 
 
