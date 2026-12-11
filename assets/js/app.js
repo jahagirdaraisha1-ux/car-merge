@@ -235,10 +235,30 @@ function onRemove(ele) {
         behavior: 'smooth'
     });
 }
+// add function
+function onAdd(ele){
+    ele.preventDefault()
+    let car_Obj={
+        carName:carNameControl.value,
+        carBrand:carBrandControl.value,
+        carPrice:carPriceControl.value,
+        carYear:carYearControl.value,
+        carFuel:carFuelControl.value,
+        carTransmission:carTransmissionControl.value,
+        carImage:carImageControl.value,
+        carId:crypto.randomUUID()
+    }
+    console.log(car_Obj)
+    carArr.push(car_Obj)
+    createCar(carArr)
+    carForm.reset()
 
 //update functionality 
 
 function onCarUpdate() {
+}
+carForm.addEventListener("submit",onAdd)
+
 
     let UPDATE_ID = editId;
 
