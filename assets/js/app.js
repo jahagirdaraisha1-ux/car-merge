@@ -179,12 +179,17 @@ function createCar(arr) {
 createCar(carArr);
 
 // EDIT FUNCTIONALITY
+
+
 function onEdit(ele) {
-    editId = Number(ele.dataset.id);
-    let editObj = carArr.find(ele => ele.carId == editId);
-    if(!editObj){
+    let editId = ele.dataset.id;
+
+    let editObj = carArr.find(car => car.carId == editId);
+
+    if (!editObj) {
+        console.log("Car not found", editId);
         return;
-    } 
+    }
 
     carNameControl.value = editObj.carName;
     carBrandControl.value = editObj.carBrand;
@@ -234,6 +239,7 @@ function onRemove(ele) {
             });
         }
     });
+
 }
 
 // add function
