@@ -181,7 +181,7 @@ createCar(carArr);
 // EDIT FUNCTIONALITY
 function onEdit(ele) {
     editId = Number(ele.dataset.id);
-    let editObj = carArr.find(ele.carId === editId);
+    let editObj = carArr.find(ele => ele.carId == editId);
     if(!editObj){
         return;
     } 
@@ -253,28 +253,27 @@ function onAdd(ele){
     carArr.push(car_Obj)
     createCar(carArr)
     carForm.reset()
-
+}
 //update functionality 
 
 function onCarUpdate() {
-}
-carForm.addEventListener("submit",onAdd)
-
-
+    carForm.addEventListener("submit",onAdd)
+    
+    
     let UPDATE_ID = editId;
-
+    
     let UPDATED_OBJ = {
 
         carName: carNameControl.value,
-
+        
         carBrand: carBrandControl.value,
-
+        
         carPrice: carPriceControl.value,
-
+        
         carYear: carYearControl.value,
-
+        
         carFuel: carFuelControl.value,
-
+        
         carTransmission: carTransmissionControl.value,
 
         carImage: carImageControl.value,
@@ -286,20 +285,22 @@ carForm.addEventListener("submit",onAdd)
     let getIndex = carArr.findIndex(car => {
         return car.carId == UPDATE_ID
     });
-
+    
     carArr[getIndex] = UPDATED_OBJ;
-
+    
     saveData();
-
+    
     createCar(carArr);
-
+    
     carForm.reset();
-
+    
     updateCarBtn.classList.add('d-none');
-
+    
     addCarBtn.classList.remove('d-none');
-
+    
+}
     
 
-}
+
+carForm.addEventListener('submit',onAdd)
 updateCarBtn.addEventListener('click',onCarUpdate)
