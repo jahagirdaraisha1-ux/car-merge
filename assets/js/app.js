@@ -202,5 +202,49 @@ function onEdit(ele) {
     });
 }
 
+//update functionality 
 
+function onCarUpdate() {
+
+    let UPDATE_ID = editId;
+
+    let UPDATED_OBJ = {
+
+        carName: carNameControl.value,
+
+        carBrand: carBrandControl.value,
+
+        carPrice: carPriceControl.value,
+
+        carYear: carYearControl.value,
+
+        carFuel: carFuelControl.value,
+
+        carTransmission: carTransmissionControl.value,
+
+        carImage: carImageControl.value,
+
+        carId: UPDATE_ID
+
+    };
+
+    let getIndex = carArr.findIndex(car => {
+        return car.carId == UPDATE_ID
+    });
+
+    carArr[getIndex] = UPDATED_OBJ;
+
+    saveData();
+
+    createCar(carArr);
+
+    carForm.reset();
+
+    updateCarBtn.classList.add('d-none');
+
+    addCarBtn.classList.remove('d-none');
+
+    
+
+}
 
